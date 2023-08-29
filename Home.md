@@ -1,1 +1,1 @@
-Welcome to the tezos-metamask-snap wiki!
+Welcome to the Tezos Snap Metamask wiki# 
