@@ -1,4 +1,4 @@
-# Welcome to the Tezos Snap Metamask wiki# 
+# Welcome to the Tezos Snap Metamask Wiki 
 
 ## How to Install the Tezos Snap?
 1. To get started make sure you have [MetaMask chrome extension](https://metamask.io/) installed and then go to the Tezos Wallet powered by Metamask [here](metamask.tezos.com).
