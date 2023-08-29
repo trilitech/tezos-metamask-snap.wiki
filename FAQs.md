@@ -8,7 +8,7 @@ A snap on MetaMask does not natively allow you to view and manage your assets in
 This might be because you are not are not the latest version of MetaMask. This is a new addition  to MetaMask.
 
 ## Is the Tezos Snap available on MetaMask Mobile?
-At the moment, Snap is not currently not available on MetaMask Mobile but requires a desktop with MetaMask chrome extension installed.
+At the moment, Snaps are currently not available on MetaMask Mobile but requires a desktop with MetaMask chrome extension installed.
 
 ## What happens if I delete the snap in MetaMask?
 Reinstalling the snap will automatically recover your account. Do note, deleting the snap does not affect your account or any onchain data associated to it.
