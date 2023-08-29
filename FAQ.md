@@ -1,5 +1,3 @@
-# FAQs
-
 ## Why do I need to use a snap for Tezos? 
 A snap is a program that expands the capabilities of MetaMask, particularly for non-EVM blockchains, eg. Tezos blockchain. This allows the user to use their MetaMask wallet to interact with Tezos dApps, specifically for signing payloads and operations. The MetaMask wallet does so by deriving a Tezos compatible address based on your MetaMask Secret Recovery Phase (SRP).
 
@@ -12,4 +10,8 @@ This might be because you are not are not the latest version of MetaMask. This i
 ## Is the Tezos Snap available on MetaMask Mobile?
 At the moment, Snap is not currently not available on MetaMask Mobile but requires a desktop with MetaMask chrome extension installed.
 
-What happens if I delete the snap in MetaMask? 
+## What happens if I delete the snap in MetaMask?
+Reinstalling the snap will automatically recover your account. Do note, deleting the snap does not affect your account or any onchain data associated to it.
+
+## How do I recover my account? 
+The Tezos snap recovery is directly leveraging MetaMask’s Secret Recovery Phrase. As long as the same recovery phrase is used, the account would be restored.
