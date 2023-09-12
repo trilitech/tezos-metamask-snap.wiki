@@ -15,3 +15,6 @@ Reinstalling the snap will automatically recover your account. Do note, deleting
 
 ## How do I recover my account? 
 The Tezos snap recovery is directly leveraging MetaMask’s Secret Recovery Phrase. As long as the same recovery phrase is used, the account would be restored.
+
+## How do I contact support regarding the snap implementation?
+You can email them on metamask-snap@trili.tech. Any and all feedback is appreciated.
